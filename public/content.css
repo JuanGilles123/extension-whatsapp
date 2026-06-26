@@ -1,0 +1,149 @@
+/* Styles injected into the chat page */
+
+.printflow-selectable-message {
+  position: relative !important;
+  transition: box-shadow 0.2s ease, outline 0.2s ease !important;
+}
+
+.printflow-message-selected {
+  outline: 2px solid #06b6d4 !important;
+  outline-offset: -2px !important;
+  box-shadow: 0 0 12px rgba(6, 182, 212, 0.4) !important;
+}
+
+.printflow-checkbox-container {
+  position: absolute !important;
+  top: 8px !important;
+  left: 8px !important;
+  z-index: 99999 !important;
+  background: rgba(15, 23, 42, 0.8) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-radius: 50% !important;
+  width: 28px !important;
+  height: 28px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2) !important;
+  backdrop-filter: blur(4px) !important;
+  transition: transform 0.2s ease, background-color 0.2s ease !important;
+}
+
+.printflow-checkbox-container:hover {
+  transform: scale(1.1) !important;
+  background: rgba(15, 23, 42, 0.95) !important;
+  border-color: rgba(6, 182, 212, 0.5) !important;
+}
+
+.printflow-checkbox {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  width: 18px !important;
+  height: 18px !important;
+  border: 2px solid #94a3b8 !important;
+  border-radius: 50% !important;
+  background-color: transparent !important;
+  cursor: pointer !important;
+  outline: none !important;
+  position: relative !important;
+  transition: border-color 0.2s ease, background-color 0.2s ease !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.printflow-checkbox:checked {
+  border-color: #06b6d4 !important;
+  background-color: #06b6d4 !important;
+}
+
+.printflow-checkbox:checked::after {
+  content: '' !important;
+  position: absolute !important;
+  top: 3px !important;
+  left: 6px !important;
+  width: 4px !important;
+  height: 8px !important;
+  border: solid white !important;
+  border-width: 0 2px 2px 0 !important;
+  transform: rotate(45deg) !important;
+}
+
+/* Specific layout adjustments for WhatsApp Web */
+div[data-id] .printflow-checkbox-container {
+  top: 10px !important;
+  left: 10px !important;
+}
+
+/* Adjust checkbox style inside grouped media grids to look compact and clean */
+div[data-id] .printflow-checkbox-container.grouped {
+  top: 6px !important;
+  left: 6px !important;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+div[data-id] .printflow-checkbox-container.grouped .printflow-checkbox {
+  width: 14px !important;
+  height: 14px !important;
+  border-width: 1.5px !important;
+}
+
+div[data-id] .printflow-checkbox-container.grouped .printflow-checkbox:checked::after {
+  top: 1px !important;
+  left: 4px !important;
+  width: 3px !important;
+  height: 6px !important;
+  border-width: 0 1.5px 1.5px 0 !important;
+}
+
+/* Media viewer thumbnail checkbox styling (outside messages) */
+.printflow-checkbox-container.grouped {
+  top: 4px !important;
+  left: 4px !important;
+  width: 20px !important;
+  height: 20px !important;
+}
+
+.printflow-checkbox-container.grouped .printflow-checkbox {
+  width: 12px !important;
+  height: 12px !important;
+  border-width: 1.5px !important;
+}
+
+.printflow-checkbox-container.grouped .printflow-checkbox:checked::after {
+  top: 1px !important;
+  left: 3px !important;
+  width: 2.5px !important;
+  height: 5px !important;
+  border-width: 0 1.5px 1.5px 0 !important;
+}
+
+/* Premium styling for the floating Select All button in the media viewer */
+.printflow-viewer-select-all {
+  position: absolute !important;
+  bottom: 120px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  background: rgba(15, 23, 42, 0.8) !important;
+  border: 1px solid rgba(6, 182, 212, 0.4) !important;
+  color: #22d3ee !important;
+  padding: 6px 16px !important;
+  border-radius: 20px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  z-index: 99999 !important;
+  backdrop-filter: blur(8px) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  transition: all 0.2s ease !important;
+}
+
+.printflow-viewer-select-all:hover {
+  background: rgba(15, 23, 42, 0.95) !important;
+  border-color: #22d3ee !important;
+  box-shadow: 0 4px 16px rgba(6, 182, 212, 0.3) !important;
+  transform: translateX(-50%) scale(1.05) !important;
+}
